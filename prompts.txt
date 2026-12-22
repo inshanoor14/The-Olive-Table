@@ -1,0 +1,112 @@
+
+LAB 13 – AI CONTENT GENERATION
+PROJECT: THE OLIVE TABLE
+WEBSITE CATEGORY: RESTAURANT MENU & INFORMATION PORTAL
+
+==================================================
+PROMPT 1: BUSINESS BRAND IDENTITY
+==================================================
+
+Act as a professional restaurant branding expert.
+
+Create a professional brand identity for a fictional restaurant called "The Olive Table".
+
+The restaurant focuses on delicious food, warm hospitality, and memorable dining experiences.
+
+Target audience:
+Families, friends, couples, and food lovers.
+
+Brand personality:
+Elegant, welcoming, modern, and sophisticated.
+
+Generate:
+1. A memorable restaurant tagline.
+2. A short brand introduction.
+3. A brand mission statement.
+4. A brand vision statement.
+5. Five brand values.
+
+Use professional and attractive language suitable for a restaurant website.
+
+
+==================================================
+PROMPT 2: WEBSITE HEADINGS AND BODY CONTENT
+==================================================
+
+Act as an experienced restaurant website content writer.
+
+Create engaging website content for "The Olive Table".
+
+The website must contain these sections:
+
+1. Home – A welcoming introduction to the restaurant.
+2. About Us – Explain the restaurant's story and purpose.
+3. Our Menu – Introduce the restaurant's food offerings.
+4. Contact Us – Invite customers to contact the restaurant.
+
+Use a warm, elegant, friendly, and professional tone.
+
+Write clear headings and short paragraphs suitable for a modern single-page website.
+
+
+==================================================
+PROMPT 3: FOOD AND MENU DESCRIPTIONS
+==================================================
+
+Act as a professional food copywriter.
+
+Create attractive descriptions for these three fictional
+restaurant menu items:
+
+1. Garden Fresh Salad
+2. Creamy Alfredo Pasta
+3. Classic Chocolate Cake
+
+For each item, provide:
+- Food name
+- Short description
+- Suggested fictional price in Pakistani Rupees
+
+Make the descriptions appetizing, simple, and professional.
+
+Keep each description short enough to fit inside a website menu card.
+
+
+==================================================
+PROMPT 4: CONTACT INFORMATION
+==================================================
+
+Act as a professional restaurant website content writer.
+
+Create a contact section for a fictional restaurant
+called "The Olive Table".
+
+Include:
+1. A welcoming contact heading.
+2. A short invitation for customers to send messages.
+3. Labels for customer name, email, and message.
+4. A polite confirmation message after form submission.
+
+Do not invent real phone numbers, addresses, or email accounts.
+Use only fictional website content and form labels.
+
+
+==================================================
+PROMPT 5: WEBSITE DESIGN AND USER EXPERIENCE
+==================================================
+
+Act as a professional web designer.
+
+Suggest a suitable visual style for The Olive Table,
+a modern restaurant website.
+
+Include:
+1. A professional colour palette.
+2. Suitable typography.
+3. Background and section styling.
+4. Navigation menu design.
+5. Menu card design.
+6. Responsive design recommendations.
+
+The website should look elegant, modern, welcoming,
+and work on desktop, tablet, and mobile screens.
